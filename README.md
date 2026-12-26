@@ -27,7 +27,7 @@ A portfolio project exploring delivery performance, fleet and costs, safety, mai
 
 The project uses a **synthetic dataset** and is a portfolio exercise. Findings describe the dataset and are not claims of real-world operational results.
 
-[Explore the project](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse) · [View dashboard screenshots](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/tree/main/power-bi#dashboard-screenshots) · [Review validation](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/docs/gold/gold_validation.md)
+[Explore the project](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse) · [View dashboard screenshots](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/power-bi/README.md#dashboard-screenshots) · [Review validation](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/docs/gold/gold_validation.md)
 
 ## More projects
 
@@ -47,6 +47,3 @@ Silver Medalist · CGPA 3.95/4.00
 
 Google Data Analytics Professional Certificate · Coursera
 
----
-
-[LinkedIn](https://www.linkedin.com/in/hamzaa-rehman/) · [Email](mailto:hamza.rehman.data@gmail.com)
