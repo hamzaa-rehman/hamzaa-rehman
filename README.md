@@ -1,49 +1,60 @@
-# Hamza Rehman
+# Hi, I'm Hamza Rehman
 
-**Logistics operations & coordination | Excel, SQL & Power BI**
+**Data Analytics | SQL · Excel · Power BI · Python**
 
 Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/hamzaa-rehman/) · [Email](mailto:hamza.rehman.data@gmail.com)
 
-I'm a Software Engineering graduate building a career in logistics operations and coordination. My experience combines cargo documentation at Dubai Cargo Village with data analysis and reporting. I enjoy bringing structure to information, checking details and helping teams work with clear, reliable records.
+I'm a Software Engineering graduate with experience in data analysis and reporting. I use SQL, Excel, Power BI and Python to explore data, check its quality and communicate findings. My portfolio includes data warehousing, business analysis and dashboards, with a recent focus on logistics data.
 
-## Logistics and reporting experience
+I graduated with a **3.95/4.00 CGPA** and received a **Silver Medal**.
 
-At **Paramount Cargo & Transport**, I used Dubai Trade to create, amend and cancel gate passes and prepare gate advices. I also prepared Sharjah Bills of Entry and organised cargo documents for finance to support invoicing.
-
-Previously, as a **Data Analyst at M2M Global Consultants**, I cleaned and validated business data and prepared summaries and reports using Excel and SQL.
-
-**Areas of interest:** Logistics coordination · Transport coordination · Cargo documentation · Operations reporting
-
-## Featured project
+## Featured projects
 
 ### [Logistics Analytics Data Warehouse & Power BI Dashboard](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse)
 
-A portfolio project exploring delivery performance, fleet and costs, safety, maintenance, customers and revenue.
+A portfolio project bringing logistics data together for analysis of delivery performance, fleet and costs, safety, maintenance, customers and revenue.
 
 - Built a three-layer SQL Server warehouse from **14 tables and 549,706 records**, with seven dimensions, six fact tables and eight reporting views.
-- Reconciled **541,172 fact records** with no missing records or selected-measure mismatches in the documented checks.
-- Developed a **five-page Power BI report** to explore operational measures and trends.
-- Analysed **170,820 pickup and delivery events**, including on-time rates of **66.73% for pickups** and **44.61% for deliveries** in the dataset.
+- Reconciled **541,172 fact records**, with no missing records or selected-measure mismatches in the documented checks.
+- Developed a **five-page Power BI report** and analysed **170,820 pickup and delivery events**.
 
-The project uses a **synthetic dataset** and is a portfolio exercise. Findings describe the dataset and are not claims of real-world operational results.
+The project uses a **synthetic dataset**. Its findings describe the dataset and should not be interpreted as results from a live operation.
 
 [Explore the project](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse) · [View dashboard screenshots](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/power-bi/README.md#dashboard-screenshots) · [Review validation](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/docs/gold/gold_validation.md)
 
-## More projects
+### [SQL Data Warehouse](https://github.com/hamzaa-rehman/sql-data-warehouse)
 
-- **[SQL Data Warehouse](https://github.com/hamzaa-rehman/sql-data-warehouse)** — integrated CRM and ERP data through Bronze, Silver and Gold layers, with a star schema and data quality checks.
-- **[SQL Exploratory Analysis](https://github.com/hamzaa-rehman/sql-data-exploratory-analysis-project)** — analysed sales, customer and product data using SQL joins, aggregations and window functions.
+Integrated CRM and ERP source data through Bronze, Silver and Gold layers in SQL Server, creating a star schema and performing data quality checks. The repository includes architecture and data flow documentation.
+
+### [SQL Data Exploratory Analysis](https://github.com/hamzaa-rehman/sql-data-exploratory-analysis-project)
+
+Explored sales, customer and product data using SQL joins, aggregations, CTEs and window functions to examine trends, performance and segments.
+
+### [SQL Data Cleaning Projects](https://github.com/hamzaa-rehman/SQL-Projects)
+
+Cleaned and standardised housing and layoffs datasets using SQL Server, including duplicate checks and missing-value handling.
+
+### [Excel Dashboard Projects](https://github.com/hamzaa-rehman/Excel-Dashboard-Projects)
+
+Built dashboards using PivotTables and PivotCharts for sales analysis and business reporting.
 
 ## Skills
 
-- **Logistics documentation:** Dubai Trade, gate passes, gate advices, Sharjah Bills of Entry and cargo file organisation
-- **Reporting and analysis:** Excel PivotTables and lookups, SQL Server, Power BI, data cleaning and validation
-- **Additional tools:** Python, Docker, DBeaver and GitHub
+- **SQL:** SQL Server, joins, CTEs, aggregations and window functions
+- **Excel:** Data preparation, formulas, PivotTables, PivotCharts and dashboards
+- **Power BI:** Power Query, data modelling, dashboards and DAX
+- **Python:** Pandas, NumPy and Matplotlib
+- **Tools:** Git, GitHub, DBeaver, Docker and Jupyter Notebook
 
-## Education
+## Experience
+
+As a **Data Analyst at M2M Global Consultants**, I cleaned and validated business data and prepared summaries and reports using Excel and SQL.
+
+At **Paramount Cargo & Transport** in Dubai, I worked with Dubai Trade gate passes and gate advices, prepared Sharjah Bills of Entry and organised cargo documents for finance. This experience adds an operational perspective to my interest in logistics analytics and coordination.
+
+## Education and certification
 
 **BS Software Engineering** · Riphah International University, Faisalabad  
 Silver Medalist · CGPA 3.95/4.00
 
 Google Data Analytics Professional Certificate · Coursera
-
