@@ -1,68 +1,52 @@
-# Hi, I'm Hamza Rehman
+# Hamza Rehman
 
-I'm a Software Engineering graduate building my career in data analytics. I work with SQL, Excel, Power BI, and Python to clean data, explore patterns, and present findings clearly.
+**Logistics operations & coordination | Excel, SQL & Power BI**
 
-I graduated with a **3.95/4.00 CGPA** and received a **Silver Medal** for my academic performance.
+Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/hamzaa-rehman/) · [Email](mailto:hamza.rehman.data@gmail.com)
 
-## What I'm Working On
+I'm a Software Engineering graduate building a career in logistics operations and coordination. My experience combines cargo documentation at Dubai Cargo Village with data analysis and reporting. I enjoy bringing structure to information, checking details and helping teams work with clear, reliable records.
 
-* Strengthening my SQL problem-solving skills
-* Building practical data-analysis projects
-* Learning Power BI and DAX in greater depth
-* Using Python for data cleaning and analysis
-* Developing a focused portfolio for data-analyst roles
+## Logistics and reporting experience
+
+At **Paramount Cargo & Transport**, I used Dubai Trade to create, amend and cancel gate passes and prepare gate advices. I also prepared Sharjah Bills of Entry and organised cargo documents for finance to support invoicing.
+
+Previously, as a **Data Analyst at M2M Global Consultants**, I cleaned and validated business data and prepared summaries and reports using Excel and SQL.
+
+**Areas of interest:** Logistics coordination · Transport coordination · Cargo documentation · Operations reporting
+
+## Featured project
+
+### [Logistics Analytics Data Warehouse & Power BI Dashboard](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse)
+
+A portfolio project exploring delivery performance, fleet and costs, safety, maintenance, customers and revenue.
+
+- Built a three-layer SQL Server warehouse from **14 tables and 549,706 records**, with seven dimensions, six fact tables and eight reporting views.
+- Reconciled **541,172 fact records** with no missing records or selected-measure mismatches in the documented checks.
+- Developed a **five-page Power BI report** to explore operational measures and trends.
+- Analysed **170,820 pickup and delivery events**, including on-time rates of **66.73% for pickups** and **44.61% for deliveries** in the dataset.
+
+The project uses a **synthetic dataset** and is a portfolio exercise. Findings describe the dataset and are not claims of real-world operational results.
+
+[Explore the project](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse) · [View dashboard screenshots](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/tree/main/power-bi#dashboard-screenshots) · [Review validation](https://github.com/hamzaa-rehman/logistics-analytics-data-warehouse/blob/main/docs/gold/gold_validation.md)
+
+## More projects
+
+- **[SQL Data Warehouse](https://github.com/hamzaa-rehman/sql-data-warehouse)** — integrated CRM and ERP data through Bronze, Silver and Gold layers, with a star schema and data quality checks.
+- **[SQL Exploratory Analysis](https://github.com/hamzaa-rehman/sql-data-exploratory-analysis-project)** — analysed sales, customer and product data using SQL joins, aggregations and window functions.
 
 ## Skills
 
-* **SQL:** SQL Server, joins, CTEs, subqueries, aggregations, and window functions
-* **Excel:** Data preparation, formulas, PivotTables, PivotCharts, and dashboards
-* **Power BI:** Power Query, data modelling, dashboards, and DAX
-* **Python:** Pandas, NumPy, and Matplotlib
-* **Tools:** Git, GitHub, DBeaver, and Jupyter Notebook
-
-## Featured Projects
-
-### SQL Data Warehouse Project
-
-An end-to-end SQL Server data warehouse built on the Medallion Architecture (Bronze → Silver → Gold), integrating raw CRM and ERP data into a business-ready star schema. Covers data ingestion, cleaning, standardization, dimensional modeling, and SQL-based data quality checks, with full architecture and data flow documentation.
-
-**Tech:** SQL Server, Docker, DBeaver, Draw.io
-
-[View the Data Warehouse project](https://github.com/hamzaa-rehman/sql-data-warehouse)
-
-### SQL Data Exploratory Analysis Project
-
-A structured SQL analysis project covering trend analysis, cumulative and performance metrics, part-to-whole contribution, and customer/product segmentation. Built around a defined analytical framework — from business question to granularity, aggregation, and final reporting — using CTEs, window functions, and KPI calculations.
-
-**Tech:** SQL Server, DBeaver
-
-[View the Exploratory Analysis project](https://github.com/hamzaa-rehman/sql-data-exploratory-analysis-project)
-
-### SQL Data Cleaning Projects
-
-SQL Server projects focused on cleaning housing and layoffs datasets, including staging tables, CTEs, window functions, missing-value handling, duplicate removal, and data standardization.
-
-[View the SQL projects](https://github.com/hamzaa-rehman/SQL-Projects)
-
-
-## Other Projects
-
-* **Donation Spot** — Final-year Software Engineering project connecting donors with people and organisations in need.
+- **Logistics documentation:** Dubai Trade, gate passes, gate advices, Sharjah Bills of Entry and cargo file organisation
+- **Reporting and analysis:** Excel PivotTables and lookups, SQL Server, Power BI, data cleaning and validation
+- **Additional tools:** Python, Docker, DBeaver and GitHub
 
 ## Education
 
-**BS Software Engineering**
-Riphah International University, Faisalabad
+**BS Software Engineering** · Riphah International University, Faisalabad  
+Silver Medalist · CGPA 3.95/4.00
 
-* CGPA: **3.95/4.00**
-* Silver Medalist
+Google Data Analytics Professional Certificate · Coursera
 
-## Certification
+---
 
-* Google Data Analytics Professional Certificate
-
-## Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-hamza-rehman-454534292/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamzaa-rehman)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamza.rehman.data@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hamzaa-rehman/) · [Email](mailto:hamza.rehman.data@gmail.com)
